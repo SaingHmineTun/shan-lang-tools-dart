@@ -18,7 +18,7 @@ const String _otherChar =
     "႐-႙၀-၉၊။"
     "!-/:-@\\[-`\\{-~\\s";
 
-String segment(String input) {
+String syllableBreak(String input) {
   String output = input;
 
   // Rule 0a
@@ -61,4 +61,8 @@ String segment(String input) {
   output = output.replaceAll(RegExp(" +"), " ");
 
   return output.trim();
+}
+
+List<String> syllableBreakAsList(String input) {
+  return syllableBreak(input).split(" ");
 }
